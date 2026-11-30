@@ -87,7 +87,7 @@ This version was scanned with SkillSpector, its critical and high alerts were re
 
 ## Rights
 
-All rights reserved by Marsad Labs. Copying or redistribution without permission is not allowed.
+All rights reserved by Marsad Labs. Copying or redistribution without permission is not allowed. Full terms are in `LICENSE`.
 
 ---
 
